@@ -103,13 +103,9 @@ Your only remedy for any problem is to stop using the service.
 ## Contact
 
 For privacy questions or to request data deletion:
-**Email:** [your-email@example.com]
+**Email:** twig.since1922@gmail.com
 
 Response time: Best effort (this is a personal project, not a business)
-
-## Governing Law
-
-This policy is governed by the laws of [Your State/Country].
 
 ## Your Agreement
 
@@ -128,4 +124,4 @@ By using this service, you acknowledge:
 
 ---
 
-© 2025 [Your Name]. This is a personal project.
+© 2025 R. This is a personal project.
